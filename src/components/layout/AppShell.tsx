@@ -6,6 +6,7 @@ import TimelineView from '../timeline/TimelineView'
 import ChaptersView from '../chapters/ChaptersView'
 import GrowthView from '../growth/GrowthView'
 import OverviewView from '../overview/OverviewView'
+import PeopleView from '../people/PeopleView'
 import { useSnapshotsData } from '../../hooks/useSnapshotsData'
 import { useChronicleData } from '../../hooks/useChronicleData'
 
@@ -42,6 +43,7 @@ export default function AppShell() {
         {activeTab === 'Timeline' && <TimelineView data={chronicleData} />}
         {activeTab === 'Story' && <ChaptersView data={chronicleData} />}
         {activeTab === 'Growth' && <GrowthView data={chronicleData} />}
+        {activeTab === 'People' && <PeopleView />}
       </main>
 
       <footer className="border-t border-gray-700 mt-12 py-6 text-center text-gray-500 text-sm">

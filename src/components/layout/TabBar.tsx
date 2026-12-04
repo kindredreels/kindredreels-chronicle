@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from 'react'
 
-const PRIMARY_TABS = ['Overview', 'Story', 'Growth'] as const
+const PRIMARY_TABS = ['Overview', 'Story', 'Growth', 'People'] as const
 const MORE_TABS = ['Timeline', 'Code Stats'] as const
 const ALL_TABS = [...PRIMARY_TABS, ...MORE_TABS] as const
 export type Tab = (typeof ALL_TABS)[number]
